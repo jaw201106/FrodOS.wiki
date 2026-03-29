@@ -1,0 +1,3 @@
+FrodOS (pronounced Fraud-OS) is an Operating System coded in C.
+
+FrodOS was created as a way for the **creator** (Jaw201106) to learn OSDev. This is a project being led by a 14 year old because the creator wanted to "deeper than something like [Arch](https://archlinux.org/) or [Gentoo](https://www.gentoo.org/)" eventually this came down to creating an OS like FrodOS. As the **writer/creator** of this Wiki. I'm _just doing this for the shits and giggles bro_.
