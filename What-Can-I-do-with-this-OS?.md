@@ -3,8 +3,11 @@ Well that's up to debate right now since this **isn't finished**. But right now 
 These differences are:
 
 -Main doesn't contain games or anything similar
+
 -Experimental has many things or attempts that are faked (e.g Filesystem or things without drivers)
+
 -Experimental is messy with code everywhere while Main is clean and has proper documentation
+
 -Main is different as it has the newest updates while Experimental is a completely different OS itself with the kernel (other files being as old as 0.03!)
 
 
