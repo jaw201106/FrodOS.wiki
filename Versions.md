@@ -36,7 +36,7 @@ This version contained changes like a video driver, extra commands, and tests fo
 
 -reboot: a command that restarted the computer
 
-halt: stopped the CPU
+-halt: stopped the CPU
 
 Version 0.04 with **help** and **version**
 
