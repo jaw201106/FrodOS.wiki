@@ -12,7 +12,7 @@ This version was a test for keyboard drivers
 
 **Version 0.03**
 
-This version was the first version to have a shell. This shell just had three basic commands. these commands were:
+This version was the first version to have a shell. This shell just had three basic commands. these commands are:
 
 -ver: A command that simply checks/tells the user what version it is
 
@@ -24,7 +24,7 @@ This version was the first version to have a shell. This shell just had three ba
 
 **Version 0.04**
 
-This version contained changes like a video driver, extra commands, and tests for the memory. Tests and commands were:
+This version contained changes like a video driver, extra commands, and tests for the memory. Tests and commands are:
 
 -_including 0.03 commands_
 
@@ -45,7 +45,7 @@ Version 0.04 with **help** and **version**
 ***
 **Version 0.05**
 
-This is a version that tested GDT and IDT tables whilst including commands that tested colors and information about the computer. These commands and tests were:
+This is a version that tested GDT and IDT tables whilst including commands that tested colors and information about the computer. These commands and tests are:
 
 -_including 0.04 commands_
 
@@ -60,3 +60,20 @@ This is a version that tested GDT and IDT tables whilst including commands that 
 _Version 0.05_ with **color**, **meminfo**, **gdtinfo**, and both the **help command** and **ver** showing the OS
 
 <img width="718" height="391" alt="image" src="https://github.com/user-attachments/assets/aa6ba837-93dc-4c5b-b792-6fdc173b2592" />
+
+***
+**Version 0.06**
+
+This is a version that included memory management and more colors for the color command, there is now a way to handle memory (via allocation) through commands. These commands are:
+
+-_Including 0.05 commands_
+
+-alloc: (or allocation) is a command that puts your memory in a specific "area" on the RAM.
+
+-freeall: is a command that takes out the RAM out of its "area."
+
+-color: (usage 0-7) is a command that was improved from 0.05 to now use 7 colors for text.
+
+_Version 0.06_ using **help**, **freeall**, **alloc**, and the **color** command.
+
+<img width="717" height="425" alt="image" src="https://github.com/user-attachments/assets/681c73e2-5a2c-4085-a793-1289345c13ca" />
