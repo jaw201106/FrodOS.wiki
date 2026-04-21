@@ -77,3 +77,20 @@ This is a version that included memory management and more colors for the color 
 _Version 0.06_ using **help**, **freeall**, **alloc**, and the **color** command.
 
 <img width="717" height="425" alt="image" src="https://github.com/user-attachments/assets/681c73e2-5a2c-4085-a793-1289345c13ca" />
+
+***
+**Version 0.07**
+
+This is an update that is considered ambitious as it fixed many issues wrong with the versions in the past and added a new filesystem, FAT32, IDT instead of polling, and video.c corrections. There were a 4 total commands added.
+
+-readmbr: this command just was to check if there was a storage device.
+
+-lf: this command stands for _list files_ and it is to show files on the storage device added.
+
+-fd: this command stands for fill directory and its purpose is to switch to another directory on the storage device.
+
+-type: this command just shows the contents of a file.
+
+Version 0.07 using **lf**, **fd**, **type**, **readmbr** in Shell. Since the lack of files, there is nothing to show in the storage device.
+
+<img width="902" height="505" alt="image" src="https://github.com/user-attachments/assets/4c0a5733-4959-45ed-b3da-25daf1e00aa3" />
