@@ -94,3 +94,29 @@ This is an update that is considered ambitious as it fixed many issues wrong wit
 Version 0.07 using **lf**, **fd**, **type**, **readmbr** in Shell. Since the lack of files, there is nothing to show in the storage device.
 
 <img width="902" height="505" alt="image" src="https://github.com/user-attachments/assets/4c0a5733-4959-45ed-b3da-25daf1e00aa3" />
+
+***
+Version 0.08
+
+This is an update that added a command and sound mostly. Here is the command that was added:
+
+-sound: simply plays a beep
+
+Version 0.08 using **sound**
+
+<img width="1076" height="583" alt="image" src="https://github.com/user-attachments/assets/2a8524fb-bfbc-40cf-a255-e217246e9818" />
+
+***
+
+Version 0.09
+
+This was a major update fixing most problems with past updates. This update added two commands and the addition of the timer. These commands were:
+
+-timer: checks the amount of ticks that elapses
+
+-uptime: checks the amount of seconds that elapses
+
+Version 0.09 showing the commands **uptime** and **timer** showing **308 seconds** passing and **31313 ticks** passing.
+
+<img width="1076" height="583" alt="image" src="https://github.com/user-attachments/assets/c645dabd-1873-458f-bf1c-e534e891b50e" />
+
