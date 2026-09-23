@@ -120,3 +120,12 @@ Version 0.09 showing the commands **uptime** and **timer** showing **308 seconds
 
 <img width="1076" height="583" alt="image" src="https://github.com/user-attachments/assets/c645dabd-1873-458f-bf1c-e534e891b50e" />
 
+***
+
+Version 0.10
+
+This was a massive update from the last. It solved one of the major problems with this kernel, although mostly empty, the OS was now capable of getting into Ring 3 and CPU privileges by using the RAM as a filesystem to help create an ELF for the shell and now it's development is going to continue again in a new environment
+
+<img width="719" height="402" alt="Screenshot_20260922_210435" src="https://github.com/user-attachments/assets/36a0c851-2f34-48fd-9f5d-44cb349e0d3b" />
+
+Commands: uhh well really there is nothing except **help**
